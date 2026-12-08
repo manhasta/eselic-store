@@ -26,6 +26,12 @@ Fullstack Next.js (TypeScript) + PostgreSQL + Redis e-commerce system built from
    docker compose --profile full up --build -d
    ```
 
+## GitHub Pages Demo
+
+The static storefront preview is published from `docs/` by the GitHub Actions workflow when changes are pushed to `main`. Enable **Settings → Pages → Source → GitHub Actions** in the repository to allow the workflow to deploy.
+
+This preview uses sample products and a browser-only demo cart. It does not process orders or payments and does not include the Next.js API, account, admin, PostgreSQL, or Redis services. Run the full application with Docker Compose to use those features.
+
 ## Default Demo Credentials
 - **Admin Dashboard (`/admin`):** `admin@eselic.com` / `Admin@2026!ChangeMe`
 - **Customer Account (`/account`):** `olivia@example.com` / `Customer@2026!`
